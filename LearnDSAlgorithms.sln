@@ -71,6 +71,16 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeleteElementAtBeginningOfD
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeleteElementAnywhereInDoublyLinkedList", "DeleteElementAnywhereInDoublyLinkedList\DeleteElementAnywhereInDoublyLinkedList.csproj", "{DD954729-5C80-4818-BD07-CC597DDA566B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StacksUsingArrays", "StacksUsingArrays\StacksUsingArrays.csproj", "{F10DB454-FEE1-47C0-B78F-38A21221D305}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StacksUsingLinkedList", "StacksUsingLinkedList\StacksUsingLinkedList.csproj", "{91887F2D-4BAE-4761-9365-854A4506D549}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QueuesUsingArrays", "QueuesUsingArrays\QueuesUsingArrays.csproj", "{AF2827DB-C724-4356-B499-A1AFED6E027D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QueuesUsingLinkedList", "QueuesUsingLinkedList\QueuesUsingLinkedList.csproj", "{04E55B3F-4343-4FE5-A2E7-922579BAA36F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DoubleEndedQueuesUsingLinkedList", "DoubleEndedQueuesUsingLinkedList\DoubleEndedQueuesUsingLinkedList.csproj", "{EB1672B1-13EB-4A60-A40C-2307A4C94FE8}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -213,6 +223,26 @@ Global
 		{DD954729-5C80-4818-BD07-CC597DDA566B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{DD954729-5C80-4818-BD07-CC597DDA566B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{DD954729-5C80-4818-BD07-CC597DDA566B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F10DB454-FEE1-47C0-B78F-38A21221D305}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F10DB454-FEE1-47C0-B78F-38A21221D305}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F10DB454-FEE1-47C0-B78F-38A21221D305}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F10DB454-FEE1-47C0-B78F-38A21221D305}.Release|Any CPU.Build.0 = Release|Any CPU
+		{91887F2D-4BAE-4761-9365-854A4506D549}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{91887F2D-4BAE-4761-9365-854A4506D549}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{91887F2D-4BAE-4761-9365-854A4506D549}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{91887F2D-4BAE-4761-9365-854A4506D549}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AF2827DB-C724-4356-B499-A1AFED6E027D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF2827DB-C724-4356-B499-A1AFED6E027D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF2827DB-C724-4356-B499-A1AFED6E027D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF2827DB-C724-4356-B499-A1AFED6E027D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{04E55B3F-4343-4FE5-A2E7-922579BAA36F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04E55B3F-4343-4FE5-A2E7-922579BAA36F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04E55B3F-4343-4FE5-A2E7-922579BAA36F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04E55B3F-4343-4FE5-A2E7-922579BAA36F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EB1672B1-13EB-4A60-A40C-2307A4C94FE8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EB1672B1-13EB-4A60-A40C-2307A4C94FE8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EB1672B1-13EB-4A60-A40C-2307A4C94FE8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EB1672B1-13EB-4A60-A40C-2307A4C94FE8}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
