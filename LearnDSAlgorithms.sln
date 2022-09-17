@@ -81,6 +81,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QueuesUsingLinkedList", "Qu
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DoubleEndedQueuesUsingLinkedList", "DoubleEndedQueuesUsingLinkedList\DoubleEndedQueuesUsingLinkedList.csproj", "{EB1672B1-13EB-4A60-A40C-2307A4C94FE8}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InsertionInBinarySearchTree", "InsertionInBinarySearchTree\InsertionInBinarySearchTree.csproj", "{8CED8FE5-28A7-4390-890D-55203BBAA777}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecursiveInsertionInBinarySearchTree", "RecursiveInsertionInBinarySearchTree\RecursiveInsertionInBinarySearchTree.csproj", "{B36823F1-484C-497D-AF23-55D9CC953F62}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -243,6 +247,14 @@ Global
 		{EB1672B1-13EB-4A60-A40C-2307A4C94FE8}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{EB1672B1-13EB-4A60-A40C-2307A4C94FE8}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{EB1672B1-13EB-4A60-A40C-2307A4C94FE8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8CED8FE5-28A7-4390-890D-55203BBAA777}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CED8FE5-28A7-4390-890D-55203BBAA777}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8CED8FE5-28A7-4390-890D-55203BBAA777}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8CED8FE5-28A7-4390-890D-55203BBAA777}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B36823F1-484C-497D-AF23-55D9CC953F62}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B36823F1-484C-497D-AF23-55D9CC953F62}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B36823F1-484C-497D-AF23-55D9CC953F62}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B36823F1-484C-497D-AF23-55D9CC953F62}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
