@@ -7,83 +7,85 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Recursion", "LearnDSAlgorit
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TailAndHeadRecursion", "TailAndHeadRecursion\TailAndHeadRecursion.csproj", "{272C9F95-0070-422F-A7C0-8772E9D4E605}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TreeRecursion", "TreeRecursion\TreeRecursion.csproj", "{08B22D4A-3EA2-48F0-9B69-E220896B044F}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TreeRecursion", "TreeRecursion\TreeRecursion.csproj", "{08B22D4A-3EA2-48F0-9B69-E220896B044F}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SumOfNNumbersRecursion", "SumOfNNumbersRecursion\SumOfNNumbersRecursion.csproj", "{DE717D76-8928-48EC-8751-785DD7E44FEB}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SumOfNNumbersRecursion", "SumOfNNumbersRecursion\SumOfNNumbersRecursion.csproj", "{DE717D76-8928-48EC-8751-785DD7E44FEB}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FactorialRecursion", "FactorialRecursion\FactorialRecursion.csproj", "{652E1EFE-5384-402D-9233-F758C3359A6E}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FactorialRecursion", "FactorialRecursion\FactorialRecursion.csproj", "{652E1EFE-5384-402D-9233-F758C3359A6E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinearSearch", "LinearSearch\LinearSearch.csproj", "{B0C27F8F-C4FC-4F01-9BA3-E4A01AD24C90}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LinearSearch", "LinearSearch\LinearSearch.csproj", "{B0C27F8F-C4FC-4F01-9BA3-E4A01AD24C90}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BinarySearchIterative", "BinarySearch\BinarySearchIterative.csproj", "{418D228F-B82C-460D-B003-EB5CCE247988}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BinarySearchIterative", "BinarySearch\BinarySearchIterative.csproj", "{418D228F-B82C-460D-B003-EB5CCE247988}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BinarySearchRecursion", "BinarySearchRecursion\BinarySearchRecursion.csproj", "{2ADCDEB2-942D-44C6-B29D-3E5FCA3EE6F8}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BinarySearchRecursion", "BinarySearchRecursion\BinarySearchRecursion.csproj", "{2ADCDEB2-942D-44C6-B29D-3E5FCA3EE6F8}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SelectionSort", "SelectionSort\SelectionSort.csproj", "{B2CCCA2B-8A2E-49C9-8F95-6ACE59886652}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SelectionSort", "SelectionSort\SelectionSort.csproj", "{B2CCCA2B-8A2E-49C9-8F95-6ACE59886652}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InsertionSort", "InsertionSort\InsertionSort.csproj", "{D5749A69-BA24-49E9-A078-3F39A423D3A3}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InsertionSort", "InsertionSort\InsertionSort.csproj", "{D5749A69-BA24-49E9-A078-3F39A423D3A3}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BubbleSort", "BubbleSort\BubbleSort.csproj", "{84BFA8F7-FCF8-473F-B431-8EF590796AC1}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BubbleSort", "BubbleSort\BubbleSort.csproj", "{84BFA8F7-FCF8-473F-B431-8EF590796AC1}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShellSort", "ShellSort\ShellSort.csproj", "{1FF1DFCA-056E-45EE-B349-84C32D5CCCC6}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ShellSort", "ShellSort\ShellSort.csproj", "{1FF1DFCA-056E-45EE-B349-84C32D5CCCC6}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MergeSort", "MergeSort\MergeSort.csproj", "{EC1E1660-6F43-4DC4-977C-C0BFF7BC3BC1}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MergeSort", "MergeSort\MergeSort.csproj", "{EC1E1660-6F43-4DC4-977C-C0BFF7BC3BC1}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuickSort", "QuickSort\QuickSort.csproj", "{0A10485E-8419-4EE4-B42B-B0D44158B0A8}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "QuickSort", "QuickSort\QuickSort.csproj", "{0A10485E-8419-4EE4-B42B-B0D44158B0A8}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CreatingAndDisplayingLinkedList", "CreatingAndDisplayingLinkedList\CreatingAndDisplayingLinkedList.csproj", "{0C8C607C-825C-4373-ACA6-AC429B20F59F}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CreatingAndDisplayingLinkedList", "CreatingAndDisplayingLinkedList\CreatingAndDisplayingLinkedList.csproj", "{0C8C607C-825C-4373-ACA6-AC429B20F59F}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InsertElementAtBeginningOfLinkedList", "InsertElementAtBeginningOfLinkedList\InsertElementAtBeginningOfLinkedList.csproj", "{EDEE3020-3F74-47F4-A7E6-866B64323042}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InsertElementAtBeginningOfLinkedList", "InsertElementAtBeginningOfLinkedList\InsertElementAtBeginningOfLinkedList.csproj", "{EDEE3020-3F74-47F4-A7E6-866B64323042}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InsertElementAnywhereInLinkedList", "InsertElementAnywhereInLinkedList\InsertElementAnywhereInLinkedList.csproj", "{2F36571C-B628-423C-BF8A-FB9D771FEB9D}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InsertElementAnywhereInLinkedList", "InsertElementAnywhereInLinkedList\InsertElementAnywhereInLinkedList.csproj", "{2F36571C-B628-423C-BF8A-FB9D771FEB9D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeleteElementAtBeginningOfLinkedList", "DeleteElementAtBeginningOfLinkedList\DeleteElementAtBeginningOfLinkedList.csproj", "{46E30CB3-FC68-4F32-A641-32678452301A}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DeleteElementAtBeginningOfLinkedList", "DeleteElementAtBeginningOfLinkedList\DeleteElementAtBeginningOfLinkedList.csproj", "{46E30CB3-FC68-4F32-A641-32678452301A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeleteElementAtEndOfLinkedList", "DeleteElementAtEndOfLinkedList\DeleteElementAtEndOfLinkedList.csproj", "{A28A313F-81B8-4580-89AD-6691E27CC090}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DeleteElementAtEndOfLinkedList", "DeleteElementAtEndOfLinkedList\DeleteElementAtEndOfLinkedList.csproj", "{A28A313F-81B8-4580-89AD-6691E27CC090}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeleteElementAnywhereInLinkedList", "DeleteElementAnywhereInLinkedList\DeleteElementAnywhereInLinkedList.csproj", "{E7DD6143-1FB9-4782-9996-13007C703397}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DeleteElementAnywhereInLinkedList", "DeleteElementAnywhereInLinkedList\DeleteElementAnywhereInLinkedList.csproj", "{E7DD6143-1FB9-4782-9996-13007C703397}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SearchElementInLinkedList", "SearchElementInLinkedList\SearchElementInLinkedList.csproj", "{ADD2E074-431D-442F-9020-B64944851979}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SearchElementInLinkedList", "SearchElementInLinkedList\SearchElementInLinkedList.csproj", "{ADD2E074-431D-442F-9020-B64944851979}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InsertElementInSortedLinkedList", "InsertElementInSortedLinkedList\InsertElementInSortedLinkedList.csproj", "{80842F80-2141-4D3F-A463-B5DDD2130A51}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InsertElementInSortedLinkedList", "InsertElementInSortedLinkedList\InsertElementInSortedLinkedList.csproj", "{80842F80-2141-4D3F-A463-B5DDD2130A51}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CreatingAndDisplayingCircularLinkedList", "CreatingAndDisplayingCircularLinkedList\CreatingAndDisplayingCircularLinkedList.csproj", "{DC3AC34E-5161-4A41-9925-36686D05D8D1}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CreatingAndDisplayingCircularLinkedList", "CreatingAndDisplayingCircularLinkedList\CreatingAndDisplayingCircularLinkedList.csproj", "{DC3AC34E-5161-4A41-9925-36686D05D8D1}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InsertElementAtBeginningOfCircularLinkedList", "InsertElementAtBeginningOfCircularLinkedList\InsertElementAtBeginningOfCircularLinkedList.csproj", "{F56EE50D-8A49-44CF-92E4-0E7D8DB21D0C}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InsertElementAtBeginningOfCircularLinkedList", "InsertElementAtBeginningOfCircularLinkedList\InsertElementAtBeginningOfCircularLinkedList.csproj", "{F56EE50D-8A49-44CF-92E4-0E7D8DB21D0C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InsertElementAnywhereInCircularLinkedList", "InsertElementAnywhereInCircularLinkedList\InsertElementAnywhereInCircularLinkedList.csproj", "{5F02F10A-184E-4770-A1D4-BD87BC2D315E}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InsertElementAnywhereInCircularLinkedList", "InsertElementAnywhereInCircularLinkedList\InsertElementAnywhereInCircularLinkedList.csproj", "{5F02F10A-184E-4770-A1D4-BD87BC2D315E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeleteElementAtBeginningOfCircularLinkedList", "DeleteElementAtBeginningOfCircularLinkedList\DeleteElementAtBeginningOfCircularLinkedList.csproj", "{05C62CE4-CED3-4A97-B4C5-84949187926D}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DeleteElementAtBeginningOfCircularLinkedList", "DeleteElementAtBeginningOfCircularLinkedList\DeleteElementAtBeginningOfCircularLinkedList.csproj", "{05C62CE4-CED3-4A97-B4C5-84949187926D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeleteElementAtEndOfCircularLinkedList", "DeleteElementAtEndOfCircularLinkedList\DeleteElementAtEndOfCircularLinkedList.csproj", "{2F578DDD-9414-4F09-BCFB-FD1EBD5FAA10}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DeleteElementAtEndOfCircularLinkedList", "DeleteElementAtEndOfCircularLinkedList\DeleteElementAtEndOfCircularLinkedList.csproj", "{2F578DDD-9414-4F09-BCFB-FD1EBD5FAA10}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeleteElementAnywhereInCircularLinkedList", "DeleteElementAnywhereInCircularLinkedList\DeleteElementAnywhereInCircularLinkedList.csproj", "{1D0A826D-4F39-4C5B-8EE0-DEE6FB8282E5}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DeleteElementAnywhereInCircularLinkedList", "DeleteElementAnywhereInCircularLinkedList\DeleteElementAnywhereInCircularLinkedList.csproj", "{1D0A826D-4F39-4C5B-8EE0-DEE6FB8282E5}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CreatingAndDisplayingDoublyLinkedList", "CreatingAndDisplayingDoublyLinkedList\CreatingAndDisplayingDoublyLinkedList.csproj", "{0ED81643-1FA5-4880-837B-D4278C9C579D}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CreatingAndDisplayingDoublyLinkedList", "CreatingAndDisplayingDoublyLinkedList\CreatingAndDisplayingDoublyLinkedList.csproj", "{0ED81643-1FA5-4880-837B-D4278C9C579D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InsertElementAtBeginningOfDoublyLinkedList", "InsertElementAtBeginningOfDoublyLinkedList\InsertElementAtBeginningOfDoublyLinkedList.csproj", "{5918566C-7397-4F4F-8D7F-663B9028D2EE}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InsertElementAtBeginningOfDoublyLinkedList", "InsertElementAtBeginningOfDoublyLinkedList\InsertElementAtBeginningOfDoublyLinkedList.csproj", "{5918566C-7397-4F4F-8D7F-663B9028D2EE}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InsertElementAnywhereInDoublyLinkedList", "InsertElementAnywhereInDoublyLinkedList\InsertElementAnywhereInDoublyLinkedList.csproj", "{13A7BB61-1045-471E-9E0E-ECCEBD8E1214}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InsertElementAnywhereInDoublyLinkedList", "InsertElementAnywhereInDoublyLinkedList\InsertElementAnywhereInDoublyLinkedList.csproj", "{13A7BB61-1045-471E-9E0E-ECCEBD8E1214}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeleteElementAtEndOfDoublyLinkedList", "DeleteElementAtEndOfDoublyLinkedList\DeleteElementAtEndOfDoublyLinkedList.csproj", "{289C976E-8A91-4AC7-93A2-F4737C1639F6}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DeleteElementAtEndOfDoublyLinkedList", "DeleteElementAtEndOfDoublyLinkedList\DeleteElementAtEndOfDoublyLinkedList.csproj", "{289C976E-8A91-4AC7-93A2-F4737C1639F6}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeleteElementAtBeginningOfDoublyLinkedList", "DeleteElementAtBeginningOfDoublyLinkedList\DeleteElementAtBeginningOfDoublyLinkedList.csproj", "{F008FE4E-8095-4CA6-A872-E3CFF2EC1D54}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DeleteElementAtBeginningOfDoublyLinkedList", "DeleteElementAtBeginningOfDoublyLinkedList\DeleteElementAtBeginningOfDoublyLinkedList.csproj", "{F008FE4E-8095-4CA6-A872-E3CFF2EC1D54}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeleteElementAnywhereInDoublyLinkedList", "DeleteElementAnywhereInDoublyLinkedList\DeleteElementAnywhereInDoublyLinkedList.csproj", "{DD954729-5C80-4818-BD07-CC597DDA566B}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DeleteElementAnywhereInDoublyLinkedList", "DeleteElementAnywhereInDoublyLinkedList\DeleteElementAnywhereInDoublyLinkedList.csproj", "{DD954729-5C80-4818-BD07-CC597DDA566B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StacksUsingArrays", "StacksUsingArrays\StacksUsingArrays.csproj", "{F10DB454-FEE1-47C0-B78F-38A21221D305}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "StacksUsingArrays", "StacksUsingArrays\StacksUsingArrays.csproj", "{F10DB454-FEE1-47C0-B78F-38A21221D305}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StacksUsingLinkedList", "StacksUsingLinkedList\StacksUsingLinkedList.csproj", "{91887F2D-4BAE-4761-9365-854A4506D549}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "StacksUsingLinkedList", "StacksUsingLinkedList\StacksUsingLinkedList.csproj", "{91887F2D-4BAE-4761-9365-854A4506D549}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QueuesUsingArrays", "QueuesUsingArrays\QueuesUsingArrays.csproj", "{AF2827DB-C724-4356-B499-A1AFED6E027D}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "QueuesUsingArrays", "QueuesUsingArrays\QueuesUsingArrays.csproj", "{AF2827DB-C724-4356-B499-A1AFED6E027D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QueuesUsingLinkedList", "QueuesUsingLinkedList\QueuesUsingLinkedList.csproj", "{04E55B3F-4343-4FE5-A2E7-922579BAA36F}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "QueuesUsingLinkedList", "QueuesUsingLinkedList\QueuesUsingLinkedList.csproj", "{04E55B3F-4343-4FE5-A2E7-922579BAA36F}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DoubleEndedQueuesUsingLinkedList", "DoubleEndedQueuesUsingLinkedList\DoubleEndedQueuesUsingLinkedList.csproj", "{EB1672B1-13EB-4A60-A40C-2307A4C94FE8}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DoubleEndedQueuesUsingLinkedList", "DoubleEndedQueuesUsingLinkedList\DoubleEndedQueuesUsingLinkedList.csproj", "{EB1672B1-13EB-4A60-A40C-2307A4C94FE8}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InsertionInBinarySearchTree", "InsertionInBinarySearchTree\InsertionInBinarySearchTree.csproj", "{8CED8FE5-28A7-4390-890D-55203BBAA777}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InsertionInBinarySearchTree", "InsertionInBinarySearchTree\InsertionInBinarySearchTree.csproj", "{8CED8FE5-28A7-4390-890D-55203BBAA777}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecursiveInsertionInBinarySearchTree", "RecursiveInsertionInBinarySearchTree\RecursiveInsertionInBinarySearchTree.csproj", "{B36823F1-484C-497D-AF23-55D9CC953F62}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RecursiveInsertionInBinarySearchTree", "RecursiveInsertionInBinarySearchTree\RecursiveInsertionInBinarySearchTree.csproj", "{B36823F1-484C-497D-AF23-55D9CC953F62}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PreorderTraversalInBinarySearchTree", "PreorderTraversalInBinarySearchTree\PreorderTraversalInBinarySearchTree.csproj", "{9EF3E0E2-7E78-44E1-A817-F5AFB25A5B6B}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -255,6 +257,10 @@ Global
 		{B36823F1-484C-497D-AF23-55D9CC953F62}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B36823F1-484C-497D-AF23-55D9CC953F62}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B36823F1-484C-497D-AF23-55D9CC953F62}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9EF3E0E2-7E78-44E1-A817-F5AFB25A5B6B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9EF3E0E2-7E78-44E1-A817-F5AFB25A5B6B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9EF3E0E2-7E78-44E1-A817-F5AFB25A5B6B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9EF3E0E2-7E78-44E1-A817-F5AFB25A5B6B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
