@@ -85,7 +85,23 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "InsertionInBinarySearchTree
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RecursiveInsertionInBinarySearchTree", "RecursiveInsertionInBinarySearchTree\RecursiveInsertionInBinarySearchTree.csproj", "{B36823F1-484C-497D-AF23-55D9CC953F62}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PreorderTraversalInBinarySearchTree", "PreorderTraversalInBinarySearchTree\PreorderTraversalInBinarySearchTree.csproj", "{9EF3E0E2-7E78-44E1-A817-F5AFB25A5B6B}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PreorderTraversalInBinarySearchTree", "PreorderTraversalInBinarySearchTree\PreorderTraversalInBinarySearchTree.csproj", "{9EF3E0E2-7E78-44E1-A817-F5AFB25A5B6B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PostorderTraversalInBinarySearchTree", "PostorderTraversalInBinarySearchTree\PostorderTraversalInBinarySearchTree.csproj", "{4DDFAD47-E3D6-4B1F-ADA3-3D4220DC6677}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LevelOrderTraversalInBinarySearchTree", "LevelOrderTraversalInBinarySearchTree\LevelOrderTraversalInBinarySearchTree.csproj", "{21C971D3-3410-4FCD-ABA3-26A857DA8134}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QueuesUsingLinkedListForBinaryTree", "QueuesUsingLinkedListForBinaryTree\QueuesUsingLinkedListForBinaryTree.csproj", "{6783A1B4-12E4-45BD-AD82-B177F1D0C31D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IterativeSearchingInBinarySearchTree", "IterativeSearchingInBinarySearchTree\IterativeSearchingInBinarySearchTree.csproj", "{C5BBA9CF-CB78-4F4B-96F7-23D0EAA57CC5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecursiveSearchingInBinarySearchTree", "RecursiveSearchingInBinarySearchTree\RecursiveSearchingInBinarySearchTree.csproj", "{FFAB5ABF-D3C8-459F-AAF1-55BFBAE0D0BC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeletionInBinarySearchTree", "DeletionInBinarySearchTree\DeletionInBinarySearchTree.csproj", "{85B0AE7F-243C-4681-8DAD-D73F9E3E179B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CountOperationsOfBinarySearchTree", "CountOperationsOfBinarySearchTree\CountOperationsOfBinarySearchTree.csproj", "{64F8C2AB-338D-42E7-A1B0-1F36025292C8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HeightOperationsOfBinarySearchTree", "HeightOperationsOfBinarySearchTree\HeightOperationsOfBinarySearchTree.csproj", "{AEE40D1D-5C3E-4A32-8D1F-DBE38D9E8D57}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -261,6 +277,38 @@ Global
 		{9EF3E0E2-7E78-44E1-A817-F5AFB25A5B6B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{9EF3E0E2-7E78-44E1-A817-F5AFB25A5B6B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{9EF3E0E2-7E78-44E1-A817-F5AFB25A5B6B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4DDFAD47-E3D6-4B1F-ADA3-3D4220DC6677}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4DDFAD47-E3D6-4B1F-ADA3-3D4220DC6677}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4DDFAD47-E3D6-4B1F-ADA3-3D4220DC6677}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4DDFAD47-E3D6-4B1F-ADA3-3D4220DC6677}.Release|Any CPU.Build.0 = Release|Any CPU
+		{21C971D3-3410-4FCD-ABA3-26A857DA8134}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{21C971D3-3410-4FCD-ABA3-26A857DA8134}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{21C971D3-3410-4FCD-ABA3-26A857DA8134}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{21C971D3-3410-4FCD-ABA3-26A857DA8134}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6783A1B4-12E4-45BD-AD82-B177F1D0C31D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6783A1B4-12E4-45BD-AD82-B177F1D0C31D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6783A1B4-12E4-45BD-AD82-B177F1D0C31D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6783A1B4-12E4-45BD-AD82-B177F1D0C31D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C5BBA9CF-CB78-4F4B-96F7-23D0EAA57CC5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5BBA9CF-CB78-4F4B-96F7-23D0EAA57CC5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5BBA9CF-CB78-4F4B-96F7-23D0EAA57CC5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5BBA9CF-CB78-4F4B-96F7-23D0EAA57CC5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FFAB5ABF-D3C8-459F-AAF1-55BFBAE0D0BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FFAB5ABF-D3C8-459F-AAF1-55BFBAE0D0BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FFAB5ABF-D3C8-459F-AAF1-55BFBAE0D0BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FFAB5ABF-D3C8-459F-AAF1-55BFBAE0D0BC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{85B0AE7F-243C-4681-8DAD-D73F9E3E179B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{85B0AE7F-243C-4681-8DAD-D73F9E3E179B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{85B0AE7F-243C-4681-8DAD-D73F9E3E179B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{85B0AE7F-243C-4681-8DAD-D73F9E3E179B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{64F8C2AB-338D-42E7-A1B0-1F36025292C8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64F8C2AB-338D-42E7-A1B0-1F36025292C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64F8C2AB-338D-42E7-A1B0-1F36025292C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64F8C2AB-338D-42E7-A1B0-1F36025292C8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AEE40D1D-5C3E-4A32-8D1F-DBE38D9E8D57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AEE40D1D-5C3E-4A32-8D1F-DBE38D9E8D57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AEE40D1D-5C3E-4A32-8D1F-DBE38D9E8D57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AEE40D1D-5C3E-4A32-8D1F-DBE38D9E8D57}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
